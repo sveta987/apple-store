@@ -12,7 +12,7 @@ import Detail from './pages/Detail/Detail'
 import Cart from './pages/Cart/Cart'
 import Checkout from './pages/Checkout/Checkout';
 
-
+/*barev azzz vonc es */
 import { BrowserRouter as Router , Routes, Route } from 'react-router-dom';
 
 const App = () => {
